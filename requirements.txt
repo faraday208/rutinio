@@ -1,0 +1,8 @@
+# Rutinio - Ritmik Odak Asistanı
+# Python 3.10+
+
+# GUI Framework
+PyGObject>=3.42.0
+
+# Window management (always-on-top)
+python-xlib>=0.33
